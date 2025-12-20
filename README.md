@@ -1,3 +1,24 @@
+uvicorn departments:app --reload
+
+verdaccio
+
+nano  ~/.config/verdaccio/config.yaml
+
+curl -i \
+  -H "Authorization: Bearer YzRhZjMyZjk4NDkzZmViYTIxZmNjYzhmMzJiN2NjNzY6MWY1ZmFlZGUzNmY3NGRlZWJk" \
+  http://localhost:4873/axios
+
+curl -I \
+  -H "Authorization: Bearer YzRhZjMyZjk4NDkzZmViYTIxZmNjYzhmMzJiN2NjNzY6MWY1ZmFlZGUzNmY3NGRlZWJk" \
+  http://localhost:4873/axios/-/axios-1.6.8.tgz
+
+curl \
+  -H "Authorization: Bearer YzRhZjMyZjk4NDkzZmViYTIxZmNjYzhmMzJiN2NjNzY6MWY1ZmFlZGUzNmY3NGRlZWJk" \
+  -o axios.tgz \
+  http://localhost:4873/axios/-/axios-1.6.8.tgz
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

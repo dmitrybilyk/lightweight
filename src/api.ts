@@ -1,5 +1,14 @@
 import type { Department, Employee } from "./types";
+import axios from "axios";
 
+export const api = axios.create({
+  baseURL: "http://localhost:8000",
+});
+
+export const getHealth = async () => {
+  const res = await api.get("/health");
+  return res.data;
+};
 
 const API_URL = "http://localhost:8000";
 
